@@ -11,7 +11,7 @@ His research focuses on Electronic Design Automation (EDA).
 
 ### Publications
 
-+ **Wenhao Lin** and Evangeline F.Y. Young. 2027. NextBF: A Tile-Granular Bellman-Ford Engine for GPU-Accelerated FPGA Routing. In Proceedings of International Symposium on Field-Programmable Gate Arrays 2027 (FPGA \'27).
++ **Wenhao Lin** and Evangeline F.Y. Young. 2027. NextBF: A Tile-Granular Bellman-Ford Engine for GPU-Accelerated FPGA Routing. (Recently Accepted)
 
 + **Wenhao Lin**, Zewen Li, Xinshi Zang, and Evangeline F.Y. Young. 2026. RND: A Mixed-Grained Parallel Routing Framework with Region-based Net Decomposition for UltraScale FPGAs. In Proceedings of International Symposium on Field-Programmable Gate Arrays 2026 (FPGA \'26). [[Paper]](https://dl.acm.org/doi/abs/10.1145/3748173.3779186) [[Code]](https://github.com/diriLin/RND)
 
