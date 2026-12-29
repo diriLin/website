@@ -11,7 +11,7 @@ His research focuses on Electronic Design Automation (EDA).
 
 ### Publications
 
-+ **Wenhao Lin**, Zewen Li, Xinshi Zang, and Evangeline F.Y. Young. 2026. RND: A Mixed-Grained Parallel Routing Framework with Region-based Net Decomposition for UltraScale FPGAs. Recently accepted by International Symposium on Field-Programmable Gate Arrays 2026 (FPGA \'26).
++ **Wenhao Lin**, Zewen Li, Xinshi Zang, and Evangeline F.Y. Young. 2026. RND: A Mixed-Grained Parallel Routing Framework with Region-based Net Decomposition for UltraScale FPGAs. In Proceedings of International Symposium on Field-Programmable Gate Arrays 2026 (FPGA \'26). [[Paper]](https://dl.acm.org/doi/abs/10.1145/3748173.3779186)
 
 + **Wenhao Lin**, Xinshi Zang, Zewen Li, and Evangeline F.Y. Young. 2025. An open-source high-concurrency and high-performance parallel router for UltraScale FPGAs. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD \'25). [[Paper]](https://ieeexplore.ieee.org/abstract/document/11075842) [[Code]](https://github.com/diriLin/Potter)
 

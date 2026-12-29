@@ -103,5 +103,5 @@ theme: Academia
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repo: https://github.com/diriLin/resume
+  repo: https://github.com/diriLin/website.git
   branch: gh-pages
